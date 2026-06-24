@@ -312,3 +312,5 @@ require (
 
 // the go.mod file did not have the correct minimum go version at the time of release tagging
 retract v0.30.0
+
+replace github.com/anchore/grype => github.com/willmurphyscode/grype v0.0.0-20260616152151-7154f6f87ce1
